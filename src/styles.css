@@ -62,7 +62,7 @@ img { display: block; max-width: 100%; }
 
 /* ---------- layout ---------- */
 .app { position: fixed; inset: 0; }
-.map-host { position: absolute; inset: 0; }
+.map-host { position: absolute; inset: 0; z-index: 0; } /* own stacking context: map controls stay under screens */
 .layer { position: absolute; inset: 0; pointer-events: none; }
 .layer > * { pointer-events: auto; }
 .top-bar { position: absolute; left: calc(var(--s-4) + var(--sal)); right: calc(var(--s-4) + var(--sar)); top: calc(var(--s-3) + var(--sat)); display: flex; gap: var(--s-2); align-items: flex-start; }
